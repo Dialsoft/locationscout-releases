@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "url": "https://github.com/Dialsoft/locationscout-releases/raw/main/v1.0.0/LocationScout.exe",
+  "sha256": "cc16692232c15507b2021a8fa9289fa8acdc4639b88a98f21e3ae0eeb6f0987e",
+  "date": "2026-12-14",
+  "notes": [
+    "First release.",
+    "Finds every reason location is not working, most important first, with Fix buttons.",
+    "Explains why a website says location is not working: browser settings, blocked sites, the site itself, and what websites guess from your internet address.",
+    "Controls page changes every switch directly; PC-wide changes show the Windows administrator prompt - no restart or signing in as administrator.",
+    "Live Test, real-browser tests, live change watching, reports and an RMM command-line mode."
+  ]
+}
