@@ -1,13 +1,11 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/Dialsoft/locationscout-releases/raw/main/v1.0.0/LocationScout.exe",
-  "sha256": "cc16692232c15507b2021a8fa9289fa8acdc4639b88a98f21e3ae0eeb6f0987e",
-  "date": "2026-12-14",
+  "version": "1.0.1",
+  "url": "https://github.com/Dialsoft/locationscout-releases/raw/main/v1.0.1/LocationScout.exe",
+  "sha256": "733713e77f2516b82e26c8ce9a443c2e232bc172d5e4d4ceecce2b94aff79248",
+  "date": "2026-12-15",
   "notes": [
-    "First release.",
-    "Finds every reason location is not working, most important first, with Fix buttons.",
-    "Explains why a website says location is not working: browser settings, blocked sites, the site itself, and what websites guess from your internet address.",
-    "Controls page changes every switch directly; PC-wide changes show the Windows administrator prompt - no restart or signing in as administrator.",
-    "Live Test, real-browser tests, live change watching, reports and an RMM command-line mode."
+    "New: Turn On for Everyone - one administrator prompt turns location on for the whole PC and every account on it (signed in or not, and new accounts), including the Geolocation Service, local policies and browsers blocked in Windows.",
+    "Fixed: started with Run as administrator, Location Scout changed the administrator's settings instead of yours. It now always works on the person signed in at the PC.",
+    "Fixed: later launches kept reopening the administrator's copy until a restart. A new launch now only reuses a copy running as the same account."
   ]
 }
